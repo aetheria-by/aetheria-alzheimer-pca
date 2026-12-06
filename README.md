@@ -2,6 +2,9 @@
 
 Este repositório reúne materiais de estudo e pesquisa, exploratórios e agregados, relacionados ao Alzheimer e ao SEA-AD. Os arquivos são apresentados apenas para estudo e pesquisa.
 
+[Baixar o PDF completo (19 páginas)](Alzheimer-SEA-AD-estudo-e-pesquisa.pdf)
+
+
 ## Aviso importante
 
 - Este material não constitui resultado médico, clínico ou diagnóstico.
