@@ -1,3 +1,7 @@
+| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
+|---|---|---|---|
+| [Português](README.md) | [Русский](README.ru.md) | [English](README.en.md) | [Català](README.ca.md) |
+
 # Alzheimer SEA-AD — materiais de estudo e pesquisa
 
 Este repositório reúne materiais de estudo e pesquisa, exploratórios e agregados, relacionados ao Alzheimer e ao SEA-AD. Os arquivos são apresentados apenas para estudo e pesquisa.
