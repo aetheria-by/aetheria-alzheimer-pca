@@ -1,6 +1,7 @@
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-|---|---|---|---|
-| [Português](README.md) | [Русский](README.ru.md) | [English](README.en.md) | [Català](README.ca.md) |
+**Idiomas:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Alzheimer SEA-AD — materiais de estudo e pesquisa
 
@@ -43,7 +44,7 @@ Não são incluídos identificadores de doadores, dados individuais, planilhas d
 
 ## Fontes, dados e atribuição
 
-A licença CC BY-NC 4.0 aplica-se à matriz processada SEA-AD 10X e à taxonomia e aos metadados ABC documentados sob essa licença, além dos termos do Allen Institute. Os workbooks de doador, cognição, CPS e neuropatologia seguem os termos do Allen Institute e a política de citação, sem CC BY-NC 4.0 atribuída a eles. Conjuntos MSigDB são sob CC BY 4.0, com possíveis restrições adicionais em conjuntos de origem terceira, e Gene Ontology é sob CC BY 4.0.
+A licença CC BY-NC 4.0 aplica-se somente à matriz processada ABC `MTG-10X-log2.h5ad` (release 20260630) e à taxonomia e aos metadados ABC (20260711) documentados sob essa licença, além dos termos do Allen Institute. Os pseudobulks SEA-AD de 22/06/2026, a planilha CPS, os workbooks de doador, cognição e neuropatologia e o objeto MERFISH seguem os termos do Allen Institute e a política de citação, sem CC BY-NC 4.0 atribuída a eles. Conjuntos MSigDB são sob CC BY 4.0, com possíveis restrições adicionais em conjuntos de origem terceira, e Gene Ontology é sob CC BY 4.0.
 
 Atribua o dataset SEA-AD específico utilizado, a publicação primária Gabitto et al. (2024), DOI 10.1038/s41593-024-01774-5, e os conjuntos MSigDB aplicáveis, conforme as políticas de citação e os termos correspondentes.
 

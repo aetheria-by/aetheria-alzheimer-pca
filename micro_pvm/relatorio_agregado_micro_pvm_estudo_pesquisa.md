@@ -1,6 +1,6 @@
 # SEA-AD MTG: associação exploratória entre Micro-PVM e sinalização sináptica
 
-**Finalidade: estudo e pesquisa.** Este é um relatório exploratório de uma análise transversal; não é resultado médico, clínico ou diagnóstico. Cópia enviada na quinta leva, em 5 de dezembro de 2026.
+**Finalidade: estudo e pesquisa.** Este é um relatório exploratório de uma análise transversal; não é resultado médico, clínico ou diagnóstico. A versão anterior foi enviada à Margaret em 5 de dezembro de 2026 e, em 6 de dezembro, ela informou que a aplicou ao repositório público. Esta v3 corrige a licença/proveniência e o status de distribuição, para substituir aquela cópia; ainda não foi enviada nem publicada. Os resultados e a análise permanecem inalterados.
 
 ## Pergunta e escopo
 
@@ -21,9 +21,9 @@ Essas associações transversais não demonstram causalidade, poda sináptica, e
 
 ## Dados, proveniência e licenças
 
-A documentação da análise identifica como fonte os dados processados públicos SEA-AD, release de núcleos finais MTG de **22 de junho de 2026**, e a planilha pública SEA-AD de CPS regional. A descrição e o acesso aos dados SEA-AD estão na página [SEA-AD Data and Downloads](https://brain-map.org/consortia/sea-ad/our-data). O uso está sujeito aos [Allen Institute Terms of Use](https://alleninstitute.org/terms-of-use/) e às exigências de atribuição; a licença indicada para os dados processados é **CC BY-NC 4.0**. O uso descrito é para pesquisa não comercial. Os dados celulares e workbooks de origem não acompanham esta cópia e não devem ser redistribuídos.
+A análise usou os H5ADs processados públicos do release de núcleos finais SEA-AD MTG de **22 de junho de 2026**, um objeto por doador, e a planilha pública de CPS regional `sea-ad_global_and_local_cps_050126.xlsx` (release de **1.º de maio de 2026**). A página [SEA-AD Data and Downloads](https://brain-map.org/consortia/sea-ad/our-data) declara que o uso dos arquivos está sujeito aos [Allen Institute Terms of Use](https://alleninstitute.org/terms-of-use/) e aos termos de parceiros externos, com citação do dataset específico e da publicação primária. Nas fontes oficiais consultadas, **não foi localizada uma declaração específica de CC BY-NC 4.0 para os pseudobulks SEA-AD de 22/06/2026 nem para a planilha CPS**; por isso, não lhes atribua essa licença. O uso descrito aqui é de pesquisa não comercial e requer a atribuição prevista nos termos aplicáveis. Os dados celulares e o workbook de origem não acompanham esta cópia e não devem ser redistribuídos.
 
-Os conjuntos de genes foram definidos a partir de Gene Ontology: **GO:0006956** (complement activation) e **GO:0099536** (synaptic signaling), com descendentes e anotações humanas conforme o protocolo documentado. A Gene Ontology informa licença **CC BY 4.0** e orientações de citação em sua [política de citação](https://geneontology.org/docs/go-citation-policy/).
+Os conjuntos de genes foram definidos a partir de Gene Ontology: **GO:0006956** (complement activation) e **GO:0099536** (synaptic signaling), com descendentes e anotações humanas conforme o protocolo documentado. A ontologia e anotações usadas foram obtidas em 30 de setembro de 2026; a Gene Ontology informa licença **CC BY 4.0** e orientações de citação em sua [política de citação](https://geneontology.org/docs/go-citation-policy/).
 
 A atribuição do atlas SEA-AD deve incluir o artigo principal de Gabitto et al. (2024), *Integrated multimodal cell atlas of Alzheimer’s disease*, [DOI 10.1038/s41593-024-01774-5](https://doi.org/10.1038/s41593-024-01774-5), além da citação específica do dataset, conforme a [política de citação do Allen Institute](https://alleninstitute.org/citation-policy/).
 
@@ -35,7 +35,7 @@ As dependências declaradas para a execução são Python 3.12.3, NumPy 2.5.3, p
 
 ## Status e auditoria
 
-A execução original está registrada como realizada em **30 de setembro de 2026**. A documentação relata recálculo independente agregado dos dois modelos, com concordância das estatísticas reportadas até tolerância de 1×10⁻¹⁰. **Isso não equivale a uma auditoria Curie. Não foi localizado um PASS de Curie vinculado aos hashes exatos dos artefatos; portanto, este material não deve ser chamado de auditado.** Este relatório foi preparado como cópia sanitizada, sem reexecutar scripts, modelos ou análises.
+A execução original está registrada como realizada em **30 de setembro de 2026**. A documentação relata recálculo independente agregado dos dois modelos, com concordância das estatísticas reportadas até tolerância de 1×10⁻¹⁰. **Isso não equivale a uma auditoria Curie. Não foi localizado um PASS de Curie vinculado aos hashes exatos dos artefatos; portanto, este material não deve ser chamado de auditado.** Margaret informou em 6 de dezembro de 2026 que aplicou a versão anterior ao repositório público. Esta v3 corrige a descrição de licença/proveniência e o status de distribuição; ainda não foi enviada nem publicada e não reexecuta scripts, modelos ou análises.
 
 ## Limitações
 

@@ -1,20 +1,25 @@
+**Языки:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
+
 # Alzheimer SEA-AD — материалы для изучения и исследования
 
 Этот репозиторий объединяет материалы для изучения и исследования, поисковые и агрегированные, связанные с болезнью Альцгеймера и SEA-AD. Файлы представлены только для изучения и исследования.
 
-[Скачать полный PDF (19 страниц)](Alzheimer-SEA-AD-estudo-e-pesquisa.pdf)
+[Скачать полный PDF (42 страницы)](Alzheimer-SEA-AD-estudo-e-pesquisa.ru.pdf)
 
 
 ## Основное содержание
 
 | Материал | Редактируемый источник | PDF |
 |---|---|---|
-| Проверка устойчивости SEA-AD | [README](seaad_resilience_check/README.md), [source_notes](seaad_resilience_check/source_notes.md), [seaad_resilience_feasibility](seaad_resilience_check/seaad_resilience_feasibility.md) | [PDF](seaad_resilience_check/seaad-resilience-check.pdf) |
-| NRN1 × MEM_E post hoc | [decision_ledger](nrn1_mem_e/NRN1_decision_ledger_2026-10-01_final_v2.download.md), [posthoc_report](nrn1_mem_e/NRN1_MEM_E_posthoc_report_2026-10-01.md), [posthoc_protocol](nrn1_mem_e/NRN1_MEM_E_posthoc_protocol_v1_2026-10-01.md) | [PDF](nrn1_mem_e/nrn1-mem-e-post-hoc.pdf) |
-| Аудит MERFISH | [audit_report](merfish_audit/audit_report.md) | [PDF](merfish_audit/merfish-audit.pdf) |
-| Micro-PVM | [analysis_report](micro_pvm/analysis_report.md), [preanalysis_protocol](micro_pvm/preanalysis_protocol.md), [source_verification](micro_pvm/source_verification.md), [relatorio_agregado](micro_pvm/relatorio_agregado_micro_pvm_estudo_pesquisa.md) | [PDF](micro_pvm/micro-pvm.pdf) |
-| Протокол подтипа композиции v2 | [composition_subtype_v2_protocol](composition_subtype_v2/composition_subtype_v2_protocol.md) | [PDF](composition_subtype_v2/composition-subtype-v2.pdf) |
-| Синтетическая симуляция комплемента | [simulacao.py](simulacao_sintetica_complemento/simulacao.py), [saida_agregada.txt](simulacao_sintetica_complemento/saida_agregada.txt) | [PDF](simulacao_sintetica_complemento/simulacao-sintetica-complemento.pdf) |
+| Проверка устойчивости SEA-AD | [README](seaad_resilience_check/README.md), [source_notes](seaad_resilience_check/source_notes.md), [seaad_resilience_feasibility](seaad_resilience_check/seaad_resilience_feasibility.md) | [PDF](seaad_resilience_check/seaad-resilience-check.ru.pdf) |
+| NRN1 × MEM_E post hoc | [decision_ledger](nrn1_mem_e/NRN1_decision_ledger_2026-10-01_final_v2.download.md), [posthoc_report](nrn1_mem_e/NRN1_MEM_E_posthoc_report_2026-10-01.md), [posthoc_protocol](nrn1_mem_e/NRN1_MEM_E_posthoc_protocol_v1_2026-10-01.md) | [PDF](nrn1_mem_e/nrn1-mem-e-post-hoc.ru.pdf) |
+| Аудит MERFISH | [audit_report](merfish_audit/audit_report.md) | [PDF](merfish_audit/merfish-audit.ru.pdf) |
+| Micro-PVM | [analysis_report](micro_pvm/analysis_report.md), [preanalysis_protocol](micro_pvm/preanalysis_protocol.md), [source_verification](micro_pvm/source_verification.md), [relatorio_agregado](micro_pvm/relatorio_agregado_micro_pvm_estudo_pesquisa.md) | [PDF](micro_pvm/micro-pvm.ru.pdf) |
+| Протокол подтипа композиции v2 | [composition_subtype_v2_protocol](composition_subtype_v2/composition_subtype_v2_protocol.md) | [PDF](composition_subtype_v2/composition-subtype-v2.ru.pdf) |
+| Синтетическая симуляция комплемента | [simulacao.py](simulacao_sintetica_complemento/simulacao.py), [saida_agregada.txt](simulacao_sintetica_complemento/saida_agregada.txt) | [PDF](simulacao_sintetica_complemento/simulacao-sintetica-complemento.ru.pdf) |
 
 
 ## Важное предупреждение
@@ -39,7 +44,7 @@
 
 ## Источники, данные и атрибуция
 
-Лицензия CC BY-NC 4.0 применяется к обработанной матрице SEA-AD 10X, а также к таксономии и метаданным ABC, задокументированным по этой лицензии, в дополнение к условиям Allen Institute. Рабочие книги доноров, когнитивных данных, CPS и нейропатологии следуют условиям Allen Institute и политике цитирования, без приписанной им лицензии CC BY-NC 4.0. Наборы MSigDB распространяются по лицензии CC BY 4.0, с возможными дополнительными ограничениями для наборов сторонних источников, а Gene Ontology — по лицензии CC BY 4.0.
+Лицензия CC BY-NC 4.0 применяется только к обработанной матрице ABC `MTG-10X-log2.h5ad` (релиз 20260630), а также к таксономии и метаданным ABC (20260711), задокументированным по этой лицензии, в дополнение к условиям Allen Institute. Псевдобалки SEA-AD от 22/06/2026, рабочая книга CPS, рабочие книги доноров, когнитивных данных и нейропатологии, а также объект MERFISH следуют условиям Allen Institute и политике цитирования, без приписанной им лицензии CC BY-NC 4.0. Наборы MSigDB распространяются по лицензии CC BY 4.0, с возможными дополнительными ограничениями для наборов сторонних источников, а Gene Ontology — по лицензии CC BY 4.0.
 
 Укажите использованный конкретный набор данных SEA-AD, первичную публикацию Gabitto et al. (2024), DOI 10.1038/s41593-024-01774-5, и применимые наборы MSigDB, в соответствии с политикой цитирования и соответствующими условиями.
 
