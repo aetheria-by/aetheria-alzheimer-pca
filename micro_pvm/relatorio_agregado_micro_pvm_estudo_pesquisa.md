@@ -1,6 +1,6 @@
 # SEA-AD MTG: associação exploratória entre Micro-PVM e sinalização sináptica
 
-**Finalidade: estudo e pesquisa.** Este é um relatório exploratório de uma análise transversal; não é resultado médico, clínico ou diagnóstico. Cópia candidata para uma futura leva privada. Não foi enviada nem publicada.
+**Finalidade: estudo e pesquisa.** Este é um relatório exploratório de uma análise transversal; não é resultado médico, clínico ou diagnóstico. Cópia enviada na quinta leva, em 5 de dezembro de 2026.
 
 ## Pergunta e escopo
 

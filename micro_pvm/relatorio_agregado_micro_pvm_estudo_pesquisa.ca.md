@@ -1,6 +1,6 @@
 # SEA-AD MTG: associació exploratòria entre Micro-PVM i senyalització sinàptica
 
-**Finalitat: estudi i recerca.** Aquest és un informe exploratori d'una anàlisi transversal; no és resultat mèdic, clínic o diagnòstic. Còpia candidata per a una futura remesa privada. No va ser enviada ni publicada.
+**Finalitat: estudi i recerca.** Aquest és un informe exploratori d'una anàlisi transversal; no és resultat mèdic, clínic o diagnòstic. Còpia enviada en la cinquena remesa, el 5 de desembre de 2026.
 
 ## Pregunta i abast
 

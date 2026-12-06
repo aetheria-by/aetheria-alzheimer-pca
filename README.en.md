@@ -27,7 +27,7 @@ No donor identifiers, individual data, working spreadsheets, raw data or exclude
 
 ## Sources, data and attribution
 
-The underlying data are processed SEA-AD/ROSMAP data, for non-commercial use under CC BY-NC 4.0, also subject to the Allen Institute terms. MSigDB sets are under CC BY 4.0 and Gene Ontology is under CC BY 4.0.
+The CC BY-NC 4.0 licence applies to the processed SEA-AD 10X matrix and to the ABC taxonomy and metadata documented under that licence, in addition to the Allen Institute terms. The donor, cognition, CPS and neuropathology workbooks follow the Allen Institute terms and citation policy, with no CC BY-NC 4.0 attributed to them. MSigDB sets are under CC BY 4.0, with possible additional restrictions on third-party source sets, and Gene Ontology is under CC BY 4.0.
 
 Cite the specific SEA-AD dataset used, the primary publication Gabitto et al. (2024), DOI 10.1038/s41593-024-01774-5, and the applicable MSigDB sets, in accordance with the citation policies and the corresponding terms.
 

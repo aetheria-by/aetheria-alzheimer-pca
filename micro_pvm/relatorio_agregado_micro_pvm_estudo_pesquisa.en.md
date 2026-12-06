@@ -1,6 +1,6 @@
 # SEA-AD MTG: exploratory association between Micro-PVM and synaptic signalling
 
-**Purpose: study and research.** This is an exploratory report of a cross-sectional analysis; it is not a medical, clinical or diagnostic result. Candidate copy for a future private batch. It was not sent or published.
+**Purpose: study and research.** This is an exploratory report of a cross-sectional analysis; it is not a medical, clinical or diagnostic result. Copy sent in the fifth batch, on 5 December 2026.
 
 ## Question and scope
 
