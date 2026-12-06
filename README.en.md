@@ -5,6 +5,18 @@ This repository brings together exploratory, aggregate study and research materi
 [Download the complete PDF (19 pages)](Alzheimer-SEA-AD-estudo-e-pesquisa.pdf)
 
 
+## Main contents
+
+| Material | Editable source | PDF |
+|---|---|---|
+| SEA-AD resilience check | [README](seaad_resilience_check/README.md), [source_notes](seaad_resilience_check/source_notes.md), [seaad_resilience_feasibility](seaad_resilience_check/seaad_resilience_feasibility.md) | [PDF](seaad_resilience_check/seaad-resilience-check.pdf) |
+| NRN1 × MEM_E post hoc | [decision_ledger](nrn1_mem_e/NRN1_decision_ledger_2026-10-01_final_v2.download.md), [posthoc_report](nrn1_mem_e/NRN1_MEM_E_posthoc_report_2026-10-01.md), [posthoc_protocol](nrn1_mem_e/NRN1_MEM_E_posthoc_protocol_v1_2026-10-01.md) | [PDF](nrn1_mem_e/nrn1-mem-e-post-hoc.pdf) |
+| MERFISH audit | [audit_report](merfish_audit/audit_report.md) | [PDF](merfish_audit/merfish-audit.pdf) |
+| Micro-PVM | [analysis_report](micro_pvm/analysis_report.md), [preanalysis_protocol](micro_pvm/preanalysis_protocol.md), [source_verification](micro_pvm/source_verification.md), [relatorio_agregado](micro_pvm/relatorio_agregado_micro_pvm_estudo_pesquisa.md) | [PDF](micro_pvm/micro-pvm.pdf) |
+| Composition subtype v2 — protocol | [composition_subtype_v2_protocol](composition_subtype_v2/composition_subtype_v2_protocol.md) | [PDF](composition_subtype_v2/composition-subtype-v2.pdf) |
+| Synthetic complement simulation | [simulacao.py](simulacao_sintetica_complemento/simulacao.py), [saida_agregada.txt](simulacao_sintetica_complemento/saida_agregada.txt) | [PDF](simulacao_sintetica_complemento/simulacao-sintetica-complemento.pdf) |
+
+
 ## Important notice
 
 - This material does not constitute a medical, clinical or diagnostic result.
