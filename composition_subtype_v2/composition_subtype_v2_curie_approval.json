@@ -1,0 +1,8 @@
+{
+  "decision": "APPROVED",
+  "auditor_agent_id": "dSqTJzAMkxqXT2ygLJguYJj",
+  "curie_pass_status": "PASS",
+  "curie_pass_message_sha256": "3a40947acbb1a8608524a3f00198089e7f24e95c811f759d33e3040e368f6ca4",
+  "protocol_sha256": "d16e209b0d5cc4443946de6a7cb9d5c114114bc753249e49c78a6a612272d091",
+  "script_sha256": "b1ae3fbb3ada713d5ea3fe9fce7aad18305050d9324094e432d30c53b3f0aa32"
+}

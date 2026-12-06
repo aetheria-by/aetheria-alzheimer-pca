@@ -1,0 +1,418 @@
+{
+  "as_released": {
+    "microglia_candidate_population": {
+      "donors_ge_100_nuclei": 82,
+      "donors_ge_20_nuclei": 84,
+      "donors_ge_50_nuclei": 84,
+      "donors_with_rows": 84,
+      "failed_flag_nuclei_in_as_released_mtg_subset": 705,
+      "failed_flag_rows_in_as_released_mtg_subset": 39,
+      "gene_set_size": 66,
+      "genes_mapped_to_matrix": 63,
+      "module_scores_available": 84,
+      "mtg_nuclei": 35907,
+      "mtg_pseudobulk_rows": 961,
+      "nuclei_median_among_donors": 376.0
+    },
+    "neuronal_population": {
+      "donors_ge_100_nuclei": 83,
+      "donors_ge_20_nuclei": 84,
+      "donors_ge_50_nuclei": 83,
+      "donors_with_rows": 84,
+      "failed_flag_nuclei_in_as_released_mtg_subset": 1238,
+      "failed_flag_rows_in_as_released_mtg_subset": 61,
+      "gene_set_size": 850,
+      "genes_mapped_to_matrix": 828,
+      "module_scores_available": 84,
+      "mtg_nuclei": 289940,
+      "mtg_pseudobulk_rows": 1954,
+      "nuclei_median_among_donors": 3298.0
+    },
+    "paired_donors_by_neuronal_nuclei_threshold": {
+      "L2_3_IT_ge_100_and_Micro_PVM_ge_20": 80,
+      "L2_3_IT_ge_200_and_Micro_PVM_ge_20": 79,
+      "L2_3_IT_ge_20_and_Micro_PVM_ge_20": 81,
+      "L2_3_IT_ge_50_and_Micro_PVM_ge_20": 80
+    },
+    "paired_join": {
+      "ADNC_categories_in_pair": {
+        "High": 39,
+        "Intermediate": 21,
+        "Low": 12,
+        "Not AD": 9
+      },
+      "CPS_local_nonmissing_in_pair": 81,
+      "QNP_grey_matter_nonmissing_in_pair": {
+        "number of AT8 positive cells per area": 81,
+        "number of Iba1 positive cells per area": 81,
+        "percent 6e10 positive area": 81,
+        "percent AT8 positive area": 81,
+        "percent Iba1 positive area": 81
+      },
+      "age_at_last_assessment_to_death_years": {
+        "max": 10.0,
+        "median": 3.0,
+        "min": 0.0,
+        "n": 81,
+        "within_1_year": 9,
+        "within_2_years": 40,
+        "within_3_years": 58,
+        "within_5_years": 72
+      },
+      "age_at_visit_years_span_min_median_max": {
+        "max": 24.0,
+        "median": 12.0,
+        "min": 3.0
+      },
+      "cognitive_rows_in_paired_donors": 639,
+      "cognitive_visits_per_donor_min_median_max": {
+        "max": 14,
+        "median": 7.0,
+        "min": 3
+      },
+      "complement_module_scores_available_in_pair": 81,
+      "core_metadata_nonmissing_in_pair": {
+        "APOE Genotype": 81,
+        "Age at Death": 81,
+        "Arteriolosclerosis": 81,
+        "Atherosclerosis": 75,
+        "Braak": 81,
+        "CERAD score": 81,
+        "Cognitive Status": 81,
+        "Highest Lewy Body Disease": 81,
+        "LATE": 81,
+        "Overall AD neuropathological Change": 81,
+        "PMI": 81,
+        "RIN": 81,
+        "Sex": 81,
+        "Thal": 81,
+        "Years of education": 81
+      },
+      "direct_cognitive_and_timing_nonmissing_in_pair": {
+        "Interval from last CASI in months": 69,
+        "Interval from last MMSE in months": 80,
+        "Interval from last MOCA in months": 14,
+        "Last CASI Score": 69,
+        "Last MMSE Score": 80,
+        "Last MOCA Score": 14
+      },
+      "direct_cognitive_interval_months": {
+        "Interval from last CASI in months": {
+          "max": 127.2,
+          "median": 25.8,
+          "min": 0.7,
+          "n": 69
+        },
+        "Interval from last MMSE in months": {
+          "max": 117.6,
+          "median": 27.7,
+          "min": 1.8,
+          "n": 80
+        }
+      },
+      "harmonized_domain_any_visit_donors": {
+        "EXF_E": 80,
+        "LAN_E": 80,
+        "MEM_E": 80,
+        "VSP_E": 81
+      },
+      "harmonized_domain_latest_visit_donors": {
+        "EXF_E": 75,
+        "LAN_E": 74,
+        "MEM_E": 75,
+        "VSP_E": 71
+      },
+      "harmonized_slope_donors_with_any_value": {
+        "slope_zcasi_irt0": 69,
+        "slope_zexf0": 69,
+        "slope_zlan0": 69,
+        "slope_zmem0": 69,
+        "slope_zvsp0": 69
+      },
+      "neuron_module_scores_available_in_pair": 81,
+      "paired_donors_ge20_each_population": 81
+    }
+  },
+  "exclude_failed_flag_sensitivity": {
+    "microglia_candidate_population": {
+      "donors_ge_100_nuclei": 81,
+      "donors_ge_20_nuclei": 83,
+      "donors_ge_50_nuclei": 82,
+      "donors_with_rows": 83,
+      "failed_flag_nuclei_in_as_released_mtg_subset": 705,
+      "failed_flag_rows_in_as_released_mtg_subset": 39,
+      "gene_set_size": 66,
+      "genes_mapped_to_matrix": 63,
+      "module_scores_available": 83,
+      "mtg_nuclei": 35202,
+      "mtg_pseudobulk_rows": 922,
+      "nuclei_median_among_donors": 380.0
+    },
+    "neuronal_population": {
+      "donors_ge_100_nuclei": 82,
+      "donors_ge_20_nuclei": 83,
+      "donors_ge_50_nuclei": 83,
+      "donors_with_rows": 83,
+      "failed_flag_nuclei_in_as_released_mtg_subset": 1238,
+      "failed_flag_rows_in_as_released_mtg_subset": 61,
+      "gene_set_size": 850,
+      "genes_mapped_to_matrix": 828,
+      "module_scores_available": 83,
+      "mtg_nuclei": 288702,
+      "mtg_pseudobulk_rows": 1893,
+      "nuclei_median_among_donors": 3319.0
+    },
+    "paired_donors_by_neuronal_nuclei_threshold": {
+      "L2_3_IT_ge_100_and_Micro_PVM_ge_20": 79,
+      "L2_3_IT_ge_200_and_Micro_PVM_ge_20": 79,
+      "L2_3_IT_ge_20_and_Micro_PVM_ge_20": 80,
+      "L2_3_IT_ge_50_and_Micro_PVM_ge_20": 80
+    },
+    "paired_join": {
+      "ADNC_categories_in_pair": {
+        "High": 38,
+        "Intermediate": 21,
+        "Low": 12,
+        "Not AD": 9
+      },
+      "CPS_local_nonmissing_in_pair": 80,
+      "QNP_grey_matter_nonmissing_in_pair": {
+        "number of AT8 positive cells per area": 80,
+        "number of Iba1 positive cells per area": 80,
+        "percent 6e10 positive area": 80,
+        "percent AT8 positive area": 80,
+        "percent Iba1 positive area": 80
+      },
+      "age_at_last_assessment_to_death_years": {
+        "max": 10.0,
+        "median": 3.0,
+        "min": 0.0,
+        "n": 80,
+        "within_1_year": 9,
+        "within_2_years": 39,
+        "within_3_years": 57,
+        "within_5_years": 71
+      },
+      "age_at_visit_years_span_min_median_max": {
+        "max": 24.0,
+        "median": 12.0,
+        "min": 3.0
+      },
+      "cognitive_rows_in_paired_donors": 632,
+      "cognitive_visits_per_donor_min_median_max": {
+        "max": 14,
+        "median": 7.0,
+        "min": 3
+      },
+      "complement_module_scores_available_in_pair": 80,
+      "core_metadata_nonmissing_in_pair": {
+        "APOE Genotype": 80,
+        "Age at Death": 80,
+        "Arteriolosclerosis": 80,
+        "Atherosclerosis": 74,
+        "Braak": 80,
+        "CERAD score": 80,
+        "Cognitive Status": 80,
+        "Highest Lewy Body Disease": 80,
+        "LATE": 80,
+        "Overall AD neuropathological Change": 80,
+        "PMI": 80,
+        "RIN": 80,
+        "Sex": 80,
+        "Thal": 80,
+        "Years of education": 80
+      },
+      "direct_cognitive_and_timing_nonmissing_in_pair": {
+        "Interval from last CASI in months": 68,
+        "Interval from last MMSE in months": 79,
+        "Interval from last MOCA in months": 13,
+        "Last CASI Score": 68,
+        "Last MMSE Score": 79,
+        "Last MOCA Score": 13
+      },
+      "direct_cognitive_interval_months": {
+        "Interval from last CASI in months": {
+          "max": 127.2,
+          "median": 26.65,
+          "min": 0.7,
+          "n": 68
+        },
+        "Interval from last MMSE in months": {
+          "max": 117.6,
+          "median": 27.7,
+          "min": 1.8,
+          "n": 79
+        }
+      },
+      "harmonized_domain_any_visit_donors": {
+        "EXF_E": 79,
+        "LAN_E": 79,
+        "MEM_E": 79,
+        "VSP_E": 80
+      },
+      "harmonized_domain_latest_visit_donors": {
+        "EXF_E": 74,
+        "LAN_E": 73,
+        "MEM_E": 74,
+        "VSP_E": 70
+      },
+      "harmonized_slope_donors_with_any_value": {
+        "slope_zcasi_irt0": 68,
+        "slope_zexf0": 68,
+        "slope_zlan0": 68,
+        "slope_zmem0": 68,
+        "slope_zvsp0": 68
+      },
+      "neuron_module_scores_available_in_pair": 80,
+      "paired_donors_ge20_each_population": 80
+    }
+  },
+  "gene_sets": {
+    "complement": {
+      "genes_in_set": 66,
+      "name": "GOBP_COMPLEMENT_ACTIVATION",
+      "source_version": "MSigDB v2025.1.Hs"
+    },
+    "synaptic": {
+      "genes_in_set": 850,
+      "name": "GOBP_SYNAPTIC_SIGNALING",
+      "source_version": "MSigDB v2025.1.Hs"
+    }
+  },
+  "inputs": {
+    "cognition": {
+      "file": "harmonized_cognitive_scores_2024-12-13.xlsx",
+      "url": "https://cdn.prod.website-files.com/689cfbd308fa7373b604d290/68debdfd4748b7546943a7b4_sea-ad_cohort_harmonized_cognitive_scores_20241213.xlsx"
+    },
+    "cps": {
+      "file": "global_local_cps_2026-05-01.xlsx",
+      "url": "https://cdn.prod.website-files.com/689cfbd308fa7373b604d290/6a457afa3e9ab7e81cabccb1_sea-ad_global_and_local_cps_050126.xlsx"
+    },
+    "immune": {
+      "file": "Immune_pseudobulk_2026-06-22.h5ad",
+      "url": "https://sea-ad-single-cell-profiling.s3.amazonaws.com/Multiregion_2026/pseudobulk_objects/SEAAD_Immune_HIP_MEC_LEC_ITG_MTG_FI_STG_DFC_AnG_V1C_RNAseq_final-nuclei_pseudobulked.2026-06-22.h5ad"
+    },
+    "l23it": {
+      "file": "L23-IT_pseudobulk_2026-06-22.h5ad",
+      "url": "https://sea-ad-single-cell-profiling.s3.amazonaws.com/Multiregion_2026/pseudobulk_objects/SEAAD_L23-IT_HIP_MEC_LEC_ITG_MTG_FI_STG_DFC_AnG_V1C_RNAseq_final-nuclei_pseudobulked.2026-06-22.h5ad"
+    },
+    "metadata": {
+      "file": "donor_metadata_2024-07-24.xlsx",
+      "url": "https://cdn.prod.website-files.com/689cfbd308fa7373b604d290/68debdfdd1b8e9f8fd64dab0_sea-ad_cohort_donor_metadata_072524.xlsx"
+    },
+    "qnp": {
+      "file": "neuropathology_summary_all_regions_2026-06-30.xlsx",
+      "url": "https://cdn.prod.website-files.com/689cfbd308fa7373b604d290/6a4579d1d67150b0e69ad044_sea-ad-quantitative-neuropathology-063026.xlsx"
+    }
+  },
+  "populations": {
+    "microglia_candidate": "Micro-PVM supertype family in the official Immune pseudobulk object",
+    "neuronal": "L2/3 IT (L2/3 intratelencephalic glutamatergic subclass)"
+  },
+  "public_cognition_cohort": {
+    "age_at_visit_range_years": [
+      56,
+      100
+    ],
+    "age_span_years_min_median_max": [
+      3,
+      12.0,
+      24
+    ],
+    "donor_visits_min_median_max": [
+      3,
+      7.0,
+      14
+    ],
+    "donors": 81,
+    "row_nonmissing_counts": {
+      "EXF_E": 629,
+      "EXF_E_SE": 629,
+      "LAN_E": 625,
+      "LAN_E_SE": 625,
+      "MEM_E": 629,
+      "MEM_E_SE": 629,
+      "VSP_E": 609,
+      "VSP_E_SE": 609,
+      "slope_zcasi_irt0": 551,
+      "slope_zexf0": 551,
+      "slope_zlan0": 551,
+      "slope_zmem0": 551,
+      "slope_zvsp0": 551
+    },
+    "rows": 639,
+    "visits": 22
+  },
+  "public_pathology_cohort": {
+    "adnc_categories": {
+      "High": 42,
+      "Intermediate": 21,
+      "Low": 12,
+      "Not AD": 9
+    },
+    "clinical_cognitive_status_categories": {
+      "Dementia": 42,
+      "No dementia": 42
+    },
+    "cps_local_nonmissing": 84,
+    "cps_local_range_median": {
+      "max": 0.808892575,
+      "median": 0.522917745,
+      "min": 0.0200157631999999,
+      "n": 84
+    },
+    "cps_mtg_donors": 84,
+    "cps_mtg_rows": 84,
+    "metadata_donors": 84,
+    "metadata_selected_nonmissing": {
+      "APOE Genotype": 84,
+      "Age at Death": 84,
+      "Arteriolosclerosis": 84,
+      "Atherosclerosis": 77,
+      "Braak": 84,
+      "CERAD score": 84,
+      "Cognitive Status": 84,
+      "Highest Lewy Body Disease": 84,
+      "Interval from last CASI in months": 69,
+      "Interval from last MMSE in months": 80,
+      "Interval from last MOCA in months": 15,
+      "LATE": 84,
+      "Last CASI Score": 69,
+      "Last MMSE Score": 80,
+      "Last MOCA Score": 15,
+      "Overall AD neuropathological Change": 84,
+      "PMI": 84,
+      "RIN": 84,
+      "Sex": 84,
+      "Thal": 84,
+      "Years of education": 84
+    },
+    "qnp_grey_matter_donors": 84,
+    "qnp_grey_matter_nonmissing": {
+      "number of AT8 positive cells per area": 84,
+      "number of Iba1 positive cells per area": 84,
+      "percent 6e10 positive area": 84,
+      "percent AT8 positive area": 84,
+      "percent Iba1 positive area": 84
+    },
+    "qnp_mtg_donors": 84,
+    "qnp_mtg_rows": 504
+  },
+  "release_and_scope": {
+    "controlled_raw_data_accessed": false,
+    "current_official_files_checked": "2026-09-30",
+    "failure_flag_handling": "as-released primary plus sensitivity excluding experiment_component_failed rows; source notebook does not establish whether this flag is RNA-specific",
+    "hypothesis_test_or_association_model_run": false,
+    "module_score_formula": "mean(log2(CPM + 1)) across mapped genes after summing raw UMI pseudobulk rows by donor and MTG population",
+    "participant_level_output_written": false,
+    "primary_minimum_nuclei_per_population": 20,
+    "processed_pseudobulk_release_date": "2026-06-22",
+    "public_processed_inputs_only": true
+  },
+  "terms_and_attribution": {
+    "allen_citation_policy": "https://alleninstitute.org/citation-policy/",
+    "allen_terms": "https://alleninstitute.org/terms-of-use/",
+    "mSigDB_license": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp",
+    "sea_ad_data_page": "https://brain-map.org/consortia/sea-ad/our-data"
+  }
+}

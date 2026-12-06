@@ -1,0 +1,23 @@
+DEMONSTRAÇÃO MATEMÁTICA EXPLORATÓRIA — SAÍDA AGREGADA
+Estados e valores sintéticos; parâmetros arbitrários, não calibrados.
+Não são dados/observações de pessoas ou animais; nenhum ajuste a SEA-AD.
+Não constitui evidência, mecanismo biológico validado, inferência causal humana ou previsão clínica.
+
+Modelo: dS/dt = k_reparo*(1-S) - (k_dano*P + k_comp*C*gate(P))*S; Euler explícito.
+P(t) linear idêntica em todos os braços; gate=1 se P>=limiar, senão 0.
+T=10.00; N=1001; dt=0.010; P inicial/final=0.12/0.82; limiar=0.48;
+k_dano=0.180; k_reparo baseline=0.070; k_reparo baixo=0.025; k_comp=0.220; C=(0.35, 0.75).
+Gate cruza o limiar em t=5.15 (tempo sintético).
+
+Integridade S no fim (valor sintético do modelo):
+- Baseline sem complemento: 0.5355
+- Complemento local sintético C=0.35: 0.4055
+- Complemento local sintético C=0.75: 0.3015
+- Reparo menor sem complemento: 0.4714
+
+Maior diferença absoluta em S(t) versus baseline (escala do modelo):
+- C=0.35 vs baseline: 0.1301
+- C=0.75 vs baseline: 0.2341
+- reparo menor vs baseline: 0.0641
+
+Arquivos gerados: figura_agregada.png e saida_agregada.txt.

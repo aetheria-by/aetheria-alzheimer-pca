@@ -1,0 +1,70 @@
+{
+  "status": "estimated",
+  "analysis_label": "post-hoc exploratory; not confirmatory; not a replication of protein NRN1",
+  "protocol": "/workspace/seaad_nr_nrn1_gate/NRN1_MEM_E_posthoc_protocol_v1_2026-10-01.md",
+  "protocol_sha256": "24031b56ccd50b65ede07d76a86737571d260d98d6b027d83bf6d1fdb96abab0",
+  "gate_status": "pass",
+  "target_class_literal": "Neuronal: Glutamatergic",
+  "gene": "NRN1",
+  "outcome": "longitudinal MEM_E",
+  "model": "Gaussian random-intercept profile REML; MEM_E ~ lag_c3 + CPS_Local_z + NRN1_z + lag_c3:CPS_Local_z + lag_c3:NRN1_z + (1|Donor ID)",
+  "lag_definition": "Age at Death - age_vis; lag_c3 = lag - 3 years",
+  "N_donors": 80,
+  "N_visits": 629,
+  "visits_per_donor_min_median_max": [
+    3,
+    7.0,
+    14
+  ],
+  "NRN1_expression": {
+    "source": "public processed MTG-10X-log2, 2026-06-30",
+    "aggregation": "mean across all target-class cells per donor, including zeros",
+    "standardization": "sample z-score across the 80 complete analysis donors; no visit weighting"
+  },
+  "CPS_standardization": "sample z-score across unique complete analysis donors; no visit weighting",
+  "primary_result": {
+    "term": "NRN1_z × lag_c3",
+    "beta_REML": -0.010069020545616444,
+    "bootstrap_CI95_low": -0.020082255892216624,
+    "bootstrap_CI95_high": -0.0011689047810437053,
+    "bootstrap_p_two_sided_nominal": 0.032,
+    "units": "MEM_E units per year per 1 SD of donor-mean NRN1"
+  },
+  "bootstrap": {
+    "requested_replicates": 500,
+    "successful_replicates": 499,
+    "failed_replicates": 1,
+    "success_fraction": 0.998,
+    "seed": 20260930,
+    "CI_status": "percentile intervals reported",
+    "primary_CI95": [
+      -0.020082255892216624,
+      -0.0011689047810437053
+    ],
+    "primary_p_two_sided": 0.032,
+    "p_method": "v15 donor-bootstrap two-sided sign-tail calculation; nominal exploratory p"
+  },
+  "model_diagnostics": {
+    "converged": true,
+    "optimizer": "scipy L-BFGS-B profile REML",
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "fixed_design_rank": 6,
+    "fixed_design_columns": 6,
+    "fixed_design_condition_number": 19.7198229585545,
+    "donor_random_intercept_variance": 0.1847588750058191,
+    "residual_variance": 0.18210436785549897
+  },
+  "software": {
+    "python": "3.12.3",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scipy": "1.16.2"
+  },
+  "limitations": [
+    "Pós-hoc exploratório, não confirmatório e sem correção por multiplicidade além de haver um único coeficiente primário.",
+    "Não é réplica do NRN1 proteico; expressão celular terminal e MEM_E pré-óbito são medidas e tempos distintos.",
+    "Associação observacional com patologia terminal; não demonstra causalidade, resiliência individual ou benefício clínico.",
+    "O p reportado é a regra bilateral de sinais do bootstrap v15, nominal e exploratória; não é um teste confirmatório calibrado sob hipótese nula.",
+    "Mantém a especificação v15 sem ajustes adicionais por sexo, PMI ou coorte; seleção, confundimento e heterogeneidade residual limitam interpretação e transporte."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "gate_status": "pass",
+  "gate_only": true,
+  "association_model_or_estimate_run": false,
+  "protocol": "/workspace/seaad_nr_nrn1_gate/NRN1_MEM_E_posthoc_protocol_v1_2026-10-01.md",
+  "protocol_sha256": "24031b56ccd50b65ede07d76a86737571d260d98d6b027d83bf6d1fdb96abab0",
+  "analysis_label": "post-hoc exploratory; not confirmatory; not a replication of protein NRN1",
+  "inputs": {
+    "processed_expression_object": "MTG-10X-log2.h5ad; public processed release 2026-06-30",
+    "matrix_cells_by_features": [
+      1178694,
+      36601
+    ],
+    "matrix_cell_observations": 1178694,
+    "NRN1_feature_column_count": 1,
+    "NRN1_feature_column_index": 11279,
+    "target_class_literal": "Neuronal: Glutamatergic",
+    "target_cell_rows_in_taxonomy_map": 647339,
+    "target_cell_rows_joined_to_matrix": 647339,
+    "target_cell_rows_seen_in_matrix": 647339,
+    "expression_aggregation": "mean processed log2 X across every target-class cell per donor; implicit sparse zeros included",
+    "zero_is_missing": false,
+    "public_cell_metadata_release": "2026-07-11",
+    "public_cell_taxonomy_release": "2026-07-11",
+    "public_metadata_rows_for_MTG_10X": 1861334,
+    "cognitive_release": "harmonized cognitive scores 2024-12-13",
+    "donor_metadata_release": "2024-07-24",
+    "terminal_CPS_release": "Travaglini 2026 MTG CPS 2026-05-01"
+  },
+  "existing_cell_QC_rule": {
+    "minimum_target_class_nuclei_per_donor": 20,
+    "rule_source": "previously used local SEA-AD donor x Class QC; no new cell/gene detection cutoff",
+    "target_class_donors_with_any_rows": 84,
+    "target_class_donors_meeting_QC": 84,
+    "eligible_donors_with_any_nonzero_NRN1_cell_value": 84,
+    "eligible_donors_without_any_nonzero_NRN1_cell_value": 0,
+    "target_class_cells_total": 647339,
+    "target_cells_with_nonzero_NRN1": 373804
+  },
+  "v15_cognitive_mask": {
+    "status": "complete",
+    "cognitive_source_release": "SEA-AD harmonized cognitive scores workbook 2024-12-13, sheet in",
+    "terminal_CPS_source_release": "Travaglini 2026 MTG CPS workbook 2026-05-01",
+    "donor_metadata_release": "SEA-AD donor metadata 2024-07-24",
+    "source_rows": 639,
+    "source_unique_donors": 81,
+    "missing_source_fields": {
+      "Donor ID": 0,
+      "visit": 0,
+      "age_vis": 0,
+      "MEM_E": 10,
+      "MEM_E_SE": 10
+    },
+    "invalid_key_rows_excluded": 0,
+    "duplicate_key_rows": 0,
+    "duplicate_keys_with_incompatible_visit_age": 0,
+    "consolidated_donor_visit_rows": 639,
+    "rows_joined_to_donor_age_and_MTG_CPS": 639,
+    "donor_age_join_missing_rows": 0,
+    "MTG_CPS_join_missing_rows": 0,
+    "MEM_E_nonmissing_source_visits": 629,
+    "MEM_E_missing_after_visit_consolidation": 10,
+    "MEM_E_SE_missing_after_visit_consolidation": 10,
+    "MEM_E_SE_used_in_primary_v15_mask_or_model": false,
+    "donors_with_any_nonmissing_MEM_E": 80,
+    "negative_lag_rows_excluded": 0,
+    "v15_complete_visits": 629,
+    "v15_complete_donors": 80,
+    "complete_visits_per_donor_min_median_max": [
+      3,
+      7.0,
+      14
+    ],
+    "lag_years_min_median_max": [
+      0.0,
+      10.0,
+      27.0
+    ],
+    "lag_center_years": 3.0,
+    "complete_visits_by_integer_lag_year": {
+      "0": 2,
+      "1": 8,
+      "2": 30,
+      "3": 24,
+      "4": 41,
+      "5": 36,
+      "6": 37,
+      "7": 46,
+      "8": 41,
+      "9": 42,
+      "10": 39,
+      "11": 43,
+      "12": 33,
+      "13": 34,
+      "14": 31,
+      "15": 26,
+      "16": 14,
+      "17": 22,
+      "18": 12,
+      "19": 17,
+      "20": 8,
+      "21": 9,
+      "22": 8,
+      "23": 10,
+      "24": 7,
+      "25": 6,
+      "26": 2,
+      "27": 1
+    }
+  },
+  "pairing_to_the_same_v15_population": {
+    "v15_complete_donors": 80,
+    "v15_complete_visits": 629,
+    "v15_complete_donors_meeting_target_cell_QC": 80,
+    "v15_complete_donors_without_target_cell_QC": 0,
+    "v15_complete_visits_retained_in_target_join": 629,
+    "v15_complete_visits_lost_after_target_join": 0,
+    "donor_level_NRN1_mean_min_median_max_in_joined_population": [
+      0.74196194186069,
+      3.119377806442083,
+      5.601161554198393
+    ],
+    "donor_level_NRN1_mean_sd_ddof1": 1.0759200481556124,
+    "CPS_Local_MTG_mean_sd_ddof1": [
+      0.46087850243499984,
+      0.2403208630896142
+    ],
+    "extended_design_columns": 6,
+    "extended_design_rank": 6,
+    "extended_design_condition_number": 19.7198229585545
+  },
+  "gate_checks": {
+    "existing_local_processed_inputs_present": true,
+    "one_literal_target_class_only": "Neuronal: Glutamatergic",
+    "exactly_one_NRN1_feature_in_processed_matrix": true,
+    "at_least_50_complete_donors_per_v15": true,
+    "all_v15_complete_donors_have_existing_target_cell_QC": true,
+    "no_v15_complete_visits_lost_after_target_join": true,
+    "NRN1_donor_mean_has_nonzero_variance": true,
+    "CPS_has_nonzero_variance": true,
+    "extended_fixed_design_full_rank_6_of_6": true
+  },
+  "failure_reasons": [],
+  "software": {
+    "python": "3.12.3",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scipy": "1.16.2"
+  },
+  "disclaimer": "Descriptive availability only. No fitted association model, effect estimate, CI, p-value, biological interpretation, raw data, controlled data, or downloads."
+}

@@ -1,0 +1,93 @@
+{
+  "status": "completed",
+  "analysis_status": "post-hoc exploratory; non-confirmatory",
+  "selection": {
+    "method": "count-only; eligible supertype with max donors >=20 cells, then max cells among those donors, then literal label ascending",
+    "winner_supertype_label": "CS20260630_SUPR_084",
+    "minimum_cells_per_donor": 20,
+    "n_donors_at_least_20_cells": 84,
+    "n_cells_among_donors_at_least_20": 122257,
+    "taxonomy_eligible_supertype_count": 11
+  },
+  "inferential_unit": "donor",
+  "cohort": "complete-case; missingness mechanism not evaluated",
+  "n_matrix_observations": 1178694,
+  "n_matrix_metadata_overlap": 1178694,
+  "matrix_metadata_overlap_fraction": 1.0,
+  "n_donors_meeting_min_20_cells_in_winner": 84,
+  "n_donors_missing_or_non_numeric_outcome": 0,
+  "outcome_missing_fraction_among_winner_cell_qc_donors": 0.0,
+  "n_complete_donors": 84,
+  "qc": {
+    "min_cells_per_donor_in_selected_supertype": 20,
+    "max_outcome_missing_fraction": 0.2,
+    "minimum_complete_donors": 30,
+    "covariates": []
+  },
+  "contrast": {
+    "formula": "Spearman(mean_NRN1_log2_expression_by_donor_in_selected_supertype, CPS_Local_pTau_by_donor)",
+    "selection_status": "supertype selected post hoc by frozen count-only rule; exploratory test",
+    "rho": -0.331517667307887,
+    "p_value_nominal_asymptotic_two_sided": 0.0020665615784773907,
+    "p_value_interpretation": "nominal and non-confirmatory; no multiplicity adjustment does not confer confirmatory status",
+    "ci95_percentile_bootstrap_by_donor_bilateral": [
+      -0.5000031657431139,
+      -0.13530814807112926
+    ],
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20261004,
+    "covariates": []
+  },
+  "limitations": [
+    "cross-sectional association; no temporal or causal inference",
+    "no covariate adjustment; residual confounding may remain",
+    "clinical, diagnostic, or therapeutic conclusions are not supported",
+    "missingness mechanism was not evaluated"
+  ],
+  "input_provenance": {
+    "matrix": {
+      "artifact": "MTG-10X-log2.h5ad",
+      "release": "20260630",
+      "bytes": 15567624303,
+      "sha256": "d17df23b33337b2e47a24bc559c675ae4d201e933a88a00e6f7afceb978622e1"
+    },
+    "cell_metadata": {
+      "artifact": "cell_metadata_20260711.csv",
+      "release": "20260711",
+      "bytes": 1642181745,
+      "sha256": "376a0b28492e2abe31364eb938578d9b8eeca6090a5e209757f7564aae2240a4"
+    },
+    "cell_clusters": {
+      "artifact": "cell_to_cluster_membership_20260711.csv",
+      "release": "20260711",
+      "bytes": 294684600,
+      "sha256": "fb56939d3862e92317eb1b37a417e11c329c401985e944dd56571c0e501c746b"
+    },
+    "taxonomy_terms": {
+      "artifact": "cluster_annotation_term.csv",
+      "release": "20260711",
+      "bytes": 32259,
+      "sha256": "3ccc7c52285eaf64e716e6dc5b71dce1ddfddb4b069f7e48ed036350f0c42c04"
+    },
+    "cps": {
+      "artifact": "global_local_CPS_20260501.xlsx",
+      "release": "20260501",
+      "bytes": 63538,
+      "sha256": "6736b3736c57bfd3e4771c8dd9af21716e2187d5e939acdc46817904bcbc08f3"
+    }
+  },
+  "execution_artifact_hashes": {
+    "protocol_sha256": "d16e209b0d5cc4443946de6a7cb9d5c114114bc753249e49c78a6a612272d091",
+    "script_sha256": "b1ae3fbb3ada713d5ea3fe9fce7aad18305050d9324094e432d30c53b3f0aa32",
+    "curie_pass_message_sha256": "3a40947acbb1a8608524a3f00198089e7f24e95c811f759d33e3040e368f6ca4"
+  },
+  "software": {
+    "python": "3.12.3",
+    "anndata": "0.13.4",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "h5py": "3.16.0"
+  }
+}
