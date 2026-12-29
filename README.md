@@ -1,3 +1,5 @@
+**Aviso:** aquela versão do Aetheria tem erros de código conhecidos, e recomenda-se instalar a partir da versão 13.8.200 do Aetheria.
+
 **Idiomas:**
 
 | 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🏴󠁧󠁢󠁳󠁣󠁴󠁿<br>**[Scots](README.sco.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |

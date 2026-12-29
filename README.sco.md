@@ -1,3 +1,5 @@
+**Warnin:** thon version o Aetheria haes kent errors in its code, an ye're advised tae install Aetheria frae version 13.8.200 onwairds.
+
 **Leids:**
 
 | 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🏴󠁧󠁢󠁳󠁣󠁴󠁿<br>**[Scots](README.sco.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
